@@ -170,7 +170,7 @@ async def query_endpoint(request: QueryRequest, app_request: Request):
         raise HTTPException(status_code=503, detail="RAG system not ready")
     
     start_time = time.time()
-    
+    #xxx
     try:
         # Get the pre-loaded RAG system (no reloading!)
         rag_system = app_request.app.state.rag_system
